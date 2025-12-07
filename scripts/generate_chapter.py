@@ -1,5 +1,7 @@
 import yaml
 
+import utils.transport
+import utils.session
 def generate_frontmatter(chapter_id, title, description, version, author):
     frontmatter = {
         "id": chapter_id,
